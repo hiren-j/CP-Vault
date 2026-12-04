@@ -1,9 +1,6 @@
 ## **🔥 Learn To Do Time Complexity Analysis Based On The Constraints 🔥**
     
-𝗠𝘆 𝗖𝗣 𝗕𝗮𝗰𝗸𝗴𝗿𝗼𝘂𝗻𝗱: First of all, I am not a Knight or Guardian on LeetCode, but I can confidently say I have a strong ability to guess the minimum time required to make the solution acceptable. These are just my experiences, though. I solve around 2 to 3 problems in contests, but not always consistently. My problem-solving frequency in leetcode contests often looks like: 2, 2, 1, 1, 3, 1, 2, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 0, 2, 2, 2, 1, 1, 3, etc. 🧠
-It's been 1 year and 4 months since I am doing competitive programming, and through my experience, I’ve gained a solid understanding of time complexities and how to approach problems more effectively. 
-
-𝗣𝗼𝘀𝘁 𝗖𝗼𝗻𝘁𝗲𝘅𝘁: In this post, I’ll be sharing a table that will help beginners identify the time complexities based on constraints, making it easier for you to know what’s acceptable in competitive programming. Also this post is helpful for those who aren't beginner but wanted to get into CP but struggle to create a solution requiring acceptance based on the programming environment. 💻 I hope my table will help you a lot! 🚀
+𝗣𝗼𝘀𝘁 𝗖𝗼𝗻𝘁𝗲𝘅𝘁: In this post, I’ll be sharing a table that will help beginners identify the time complexities based on constraints, making it easier for you to know what’s acceptable in competitive programming. Also this post is helpful for those who aren't beginner but wanted to get into CP but struggle to create a solution requiring acceptance based on the programming environment. 
         
 	Constraints              Minimum Acceptable Time Required       Mathematical Terms
   	  N <= 15                    O(N!)                                 Factorial
@@ -22,7 +19,7 @@ It's been 1 year and 4 months since I am doing competitive programming, and thro
 
 	𝗘𝘅𝗮𝗺𝗽𝗹𝗲: Suppose if the minimum acceptable time is O(N^3) then O(N^2), O(N*sqrtN), O(NLogN), O(N), sqrt(N), O(LogN), O(1) will absolutely work out. So kindly refer to the table from top to bottom for better understanding. 📊
 
-𝗙𝗶𝗻𝗮𝗹 𝗡𝗼𝘁𝗲: This table will be super helpful 95% of the time, but there’s still a small 5% chance something unexpected could happen. One thing I always say is: "𝗡𝗲𝘃𝗲𝗿 𝘂𝗻𝗱𝗲𝗿𝗲𝘀𝘁𝗶𝗺𝗮𝘁𝗲 𝗰𝗼𝗻𝘀𝘁𝗿𝗮𝗶𝗻𝘁𝘀!" ⚠️ Use this as a reliable guide, and always try to aim for a better approach for the problem. And remember, if you encounter something that doesn’t match your expectations, consider it part of that 5%—we’re all learning and adapting! 💪
+𝗙𝗶𝗻𝗮𝗹 𝗡𝗼𝘁𝗲: This table will be super helpful 95% of the time, but there’s still a small 5% chance something unexpected could happen. One thing I always say is: "𝗡𝗲𝘃𝗲𝗿 𝘂𝗻𝗱𝗲𝗿𝗲𝘀𝘁𝗶𝗺𝗮𝘁𝗲 𝗰𝗼𝗻𝘀𝘁𝗿𝗮𝗶𝗻𝘁𝘀!" Use this as a reliable guide, and always try to aim for a better approach for the problem. And remember, if you encounter something that doesn’t match your expectations, consider it part of that 5% because we’re all learning and adapting!
 
 **🎯🤝🏻 Follow For More ╰┈➤** [Hiren Joshi - LinkedIn](https://www.linkedin.com/in/hirenjoshi1630/)
 
